@@ -468,3 +468,11 @@
   url: https://solid.sourceforge.net/
   description: Collision detection of 3D objects undergoing rigid motion and deformation.
   _subsection: Inactive
+- name: CGAL
+  github: CGAL/cgal
+  description: The public CGAL repository, see the README below.
+  _meta:
+    id: 24677392
+    stars: 6149
+    last_commit: '2026-11-30'
+    language: C++
