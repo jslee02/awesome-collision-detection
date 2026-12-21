@@ -134,7 +134,7 @@ _Research papers on collision detection, distance and proximity queries, and sup
 #### Survey
 
 * Collision Detection: A Survey (2007), S. Kockara et al. [[pdf](https://pdfs.semanticscholar.org/250e/296b4b4c1b7ac0229e57d6638fe81188121e.pdf)]
-* 3D collision detection: a survey (2001), P. Jiménez et al. [[pdf](https://users.soe.ucsc.edu/~pang/161/w06/notes/jtt01.pdf)]
+* 3D collision detection: a survey (2001), P. Jiménez et al. [[pdf](http://web.archive.org/web/20251208222522/https://users.soe.ucsc.edu/~pang/161/w06/notes/jtt01.pdf)]
 
 ## [Books](#contents)
 
@@ -161,7 +161,7 @@ _Articles, talks, tutorials, and blog posts about collision detection and relate
 
 #### Narrow-phase
 
-* [Algorithm table for narrowphase algorithms](http://www.realtimerendering.com/intersections.html)
+* [Algorithm table for narrowphase algorithms](https://www.realtimerendering.com/intersections.html)
 * [3D Collision detection](https://www.miguelcasillas.com/?mcportfolio=collision-detection-c) by [Miguel Casillas](http://www.miguelcasillas.com/?page_id=451)
 * [Collision Detection](http://www.jeffreythompson.org/collision-detection/) ([code](https://github.com/jeffThompson/CollisionDetection)) by Jeff Thompson - This book explains the algorithms behind those collisions using basic shapes like circles, rectangles, and lines so you can implement them into your own projects.
 * [Note: The Gibert-Jonson-Keerthi algorithm](https://realtimecollisiondetection.net/pubs/SIGGRAPH04_Ericson_GJK_notes.pdf) by Christer Ericson

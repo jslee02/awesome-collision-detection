@@ -26,7 +26,7 @@
     url: https://github.com/continuous-collision-detection
   _subsection: Benchmark
 - name: Algorithm table for narrowphase algorithms
-  url: http://www.realtimerendering.com/intersections.html
+  url: https://www.realtimerendering.com/intersections.html
   _subsection: Narrow-phase
 - name: 3D Collision detection
   url: https://www.miguelcasillas.com/?mcportfolio=collision-detection-c
